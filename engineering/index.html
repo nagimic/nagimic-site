@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工程模擬作品 | Nagimic Engineering</title>
+<style>
+:root{--bg:#0b1220;--panel:#111a2e;--line:rgba(148,178,220,.14);--txt:#e6edf7;--mut:#8fa3bf;--acc:#f97316;--acc2:#38bdf8}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--txt);font-family:"Noto Sans HK","Noto Sans JP",system-ui,sans-serif}
+body{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:40px 40px;min-height:100vh}
+header{max-width:1100px;margin:0 auto;padding:28px 20px 8px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:800;letter-spacing:.08em;font-size:14px;color:var(--mut)}
+.brand b{color:var(--acc)}
+.back{color:var(--txt);text-decoration:none;font-size:14px;border:1px solid var(--line);padding:8px 14px;border-radius:999px;background:rgba(17,26,46,.7);cursor:pointer}
+.hero{max-width:1100px;margin:0 auto;padding:24px 20px 8px}
+.tag{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--acc2);border:1px solid rgba(56,189,248,.35);padding:4px 10px;border-radius:4px}
+h1{font-size:clamp(28px,5vw,46px);margin:14px 0 10px;line-height:1.15}
+h1 span{color:var(--acc)}
+.lead{color:var(--mut);max-width:720px;line-height:1.7;font-size:15px}
+.stats{display:flex;gap:28px;margin:22px 0 6px;flex-wrap:wrap}
+.stats div{font-size:12px;color:var(--mut)}
+.stats strong{display:block;font-size:22px;color:var(--txt)}
+.grid{max-width:1100px;margin:0 auto;padding:24px 20px 60px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{transform:translateY(-4px);border-color:rgba(249,115,22,.6);box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.shot{position:relative;aspect-ratio:16/10;background:#0a0f1a;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot .play{position:absolute;right:14px;bottom:14px;background:var(--acc);color:#111;font-weight:800;font-size:13px;padding:8px 14px;border-radius:999px}
+.body{padding:18px 18px 20px}
+.code{font-size:11px;letter-spacing:.14em;color:var(--acc2)}
+.body h2{margin:6px 0 8px;font-size:20px}
+.body p{margin:0 0 14px;color:var(--mut);font-size:14px;line-height:1.65}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:11px;padding:4px 8px;border-radius:4px;background:rgba(148,178,220,.08);border:1px solid var(--line);color:#c7d4e6}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:0 0 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><b>NAGIMIC</b> / ENGINEERING LAB</div>
+  <a class="back" data-home>← 返回主頁</a>
+</header>
+<section class="hero">
+  <span class="tag">3D PHYSICS SIMULATION</span>
+  <h1>工程<span>吊運</span>及施工模擬</h1>
+  <p class="lead">以瀏覽器即時運行嘅 3D 物理模擬，重現香港工地常見嘅吊運同升降工序。毋須安裝，手機及電腦均可直接操作。</p>
+  <div class="stats">
+    <div><strong>2</strong>模擬項目</div>
+    <div><strong>WebGL</strong>即時渲染</div>
+    <div><strong>Mobile</strong>觸控操作</div>
+  </div>
+</section>
+<main class="grid">
+  <a class="card" data-sub="rb/">
+    <div class="shot"><img src="rb.svg" alt="香港隨車吊 RB 模擬器畫面"><span class="play">開啟模擬 ▶</span></div>
+    <div class="body">
+      <div class="code">PROJECT 01 · LORRY CRANE</div>
+      <h2>香港隨車吊 RB 3D 物理吊運模擬器</h2>
+      <p>模擬香港常見隨車吊（RB）嘅伸臂、旋轉、吊鈎升降同負載擺動，以物理引擎計算吊運過程。</p>
+      <div class="chips"><span>Three.js</span><span>React Three Fiber</span><span>Rapier Physics</span></div>
+    </div>
+  </a>
+  <a class="card" data-sub="gantry/">
+    <div class="shot"><img src="gantry.svg" alt="雙橙色升降龍門架模擬畫面"><span class="play">開啟模擬 ▶</span></div>
+    <div class="body">
+      <div class="code">PROJECT 02 · GANTRY</div>
+      <h2>雙橙色升降龍門架 × 新工字鐵 3D 施工模擬</h2>
+      <p>重現雙龍門架同步升降、吊運工字鐵（I-beam）到位嘅施工流程，可多角度檢視工序。</p>
+      <div class="chips"><span>Three.js</span><span>WebGL</span><span>施工流程</span></div>
+    </div>
+  </a>
+</main>
+<footer>© Nagimic</footer>
+<script>
+(function(){
+var RAW='https://raw.githubusercontent.com/nagimic/nagimic-site/main/';
+var CDN='https://cdn.jsdelivr.net/gh/nagimic/nagimic-site@main/';
+function load(file,base){
+  fetch(RAW+file+'?t='+Date.now()).then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(t){
+    t=t.replace(/<head([^>]*)>/i,'<head$1><base href="'+CDN+base+'">');
+    document.open();document.write(t);document.close();
+  }).catch(function(){alert('載入失敗');});
+}
+document.querySelectorAll('[data-sub]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var s=a.getAttribute('data-sub');load(s+'index.html',s);});});
+document.querySelector('[data-home]').addEventListener('click',function(e){e.preventDefault();load('site.html','');});
+})();
+</script>
+</body>
+</html>
