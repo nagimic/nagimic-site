@@ -3727,5 +3727,25 @@ footer {
             document.getElementById('mute-btn').addEventListener('click', toggleMute);
         });
     </script>
+
+<!-- nagi floating buttons -->
+<style>
+#nagi-fab{position:fixed;right:16px;bottom:88px;z-index:99999;display:flex;flex-direction:column;gap:10px}
+#nagi-fab a{display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#ff4fa3,#7c4dff);color:#fff;font:700 15px/1 sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.45);cursor:pointer}
+#nagi-fab a:active{transform:scale(.94)}
+</style>
+<div id="nagi-fab"><a data-sub="rb/" title="香港隨車吊 RB">RB</a></div>
+<script>
+(function(){
+var CDN='https://cdn.jsdelivr.net/gh/nagimic/nagimic-site@main/';
+function load(sub){
+  fetch(CDN+sub+'index.html').then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(t){
+    t=t.replace(/<head([^>]*)>/i,'<head$1><base href="'+CDN+sub+'">');
+    document.open();document.write(t);document.close();
+  }).catch(function(){alert('載入失敗');});
+}
+document.querySelectorAll('#nagi-fab a[data-sub]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();load(a.getAttribute('data-sub'));});});
+})();
+</script>
 </body>
 </html>
