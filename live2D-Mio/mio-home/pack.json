@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "id": "mio-home",
+  "creator": {
+    "name": "Mio Creator",
+    "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  "order": 100,
+  "accent": "#F472B6",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "sampling": {
+      "anisotropy": 8,
+      "mipBias": -0.45
+    },
+    "frontHairUnified": true,
+    "noseProfile": false,
+    "headSolid": {
+      "at": [
+        432,
+        260
+      ],
+      "radii": [
+        80,
+        90,
+        50
+      ],
+      "turn": 24,
+      "up": 14,
+      "down": 11,
+      "neck": [
+        9,
+        6,
+        6
+      ],
+      "hairRoundness": 0.66,
+      "back": 14
+    },
+    "backHairGlobe": {
+      "rim": 36,
+      "drapeDepth": 10
+    },
+    "bangsShadow": {
+      "alpha": 0.085,
+      "offsetY": 5.5
+    },
+    "eyeGaze": {
+      "irisX": 5.8,
+      "irisUpY": 3.4,
+      "irisDownY": 3.6,
+      "pupilX": 5.8,
+      "pupilUpY": 3.4,
+      "pupilDownY": 3.6,
+      "highlightMainX": 6.2,
+      "highlightMainY": 3.8,
+      "highlightSubX": 5.2,
+      "highlightSubY": 3.2
+    },
+    "eyeJelly": {
+      "gain": 1.85
+    },
+    "lashWiggle": 1,
+    "hairPhysics": {
+      "damping": 0.86,
+      "impulse": 1.25
+    }
+  },
+  "license": "All Rights Reserved",
+  "i18n": {
+    "zh-TW": {
+      "name": "Mio",
+      "studioTitle": "Mio Live2D Studio",
+      "tagline": "銀長髮貓耳 · 粉紅黑蕾絲水手領外套裙",
+      "featureHint": "38 層高解析拆件，含物理貓耳、多層長髮垂墜、星芒粉瞳與 AIUEO 遮罩嘴型",
+      "keywords": "mio 米歐 銀髮 貓耳 粉紅眼 蕾絲 水手領 換角色 switch character"
+    },
+    "zh-CN": {
+      "name": "Mio",
+      "studioTitle": "Mio Live2D Studio",
+      "tagline": "银长发猫耳 · 粉红黑蕾丝水手领外套裙",
+      "featureHint": "38 层高解析拆件，含物理猫耳、多层长发垂坠、星芒粉瞳与 AIUEO 遮罩嘴型",
+      "keywords": "mio 米欧 银发 猫耳 粉红眼 蕾丝 水手领 换角色 switch character"
+    },
+    "en": {
+      "name": "Mio",
+      "studioTitle": "Mio Live2D Studio",
+      "tagline": "Silver Long Hair Cat-Ear · Pink & Black Lace Sailor Set",
+      "featureHint": "38 high-res layers with spring cat ears, flowing silver hair physics, starry pink eyes & AIUEO masked mouth",
+      "keywords": "mio cat ear silver hair pink eyes lace sailor dress switch character"
+    },
+    "ja": {
+      "name": "Mio",
+      "studioTitle": "Mio Live2D Studio",
+      "tagline": "銀ロング猫耳 · ピンク＆黒レースセーラー服",
+      "featureHint": "高解像度38パーツ、揺れる猫耳・銀ロング髪物理・星目＆AIUEOマスク口",
+      "keywords": "mio ミオ 銀髪 猫耳 ピンク目 レース セーラー服 キャラ切替"
+    },
+    "ko": {
+      "name": "Mio",
+      "studioTitle": "Mio Live2D Studio",
+      "tagline": "은발 고양이귀 · 핑크 블랙 레이스 세일러 세트",
+      "featureHint": "38개 고해상도 파츠, 고양이귀 물리·은발 롱헤어·별눈 및 AIUEO 마스크 입",
+      "keywords": "mio 미오 은발 고양이귀 핑크눈 레이스 세일러 캐릭터 전환"
+    }
+  },
+  "version": "2.0.0",
+  "name": "Mio (Casual Home Ver.)",
+  "nameZh": "Mio（居家睡衣版）",
+  "title": {
+    "zh-TW": "Mio（居家睡衣版）",
+    "zh-CN": "Mio（居家睡衣版）",
+    "en": "Mio (Casual Home Ver.)"
+  },
+  "description": {
+    "zh-TW": "銀長髮貓耳少女 Mio 居家睡衣造型（原畫實穿拆層）：自然露肩粉色針織外套、荷葉邊細肩帶睡衣、睡褲、大腿蕾絲環與可開關貓咪眼罩。",
+    "zh-CN": "银长发猫耳少女 Mio 居家睡衣造型（原画实穿拆层）：自然露肩粉色针织外套、荷叶边吊带睡衣、睡裤、大腿蕾丝环与可开关猫咪眼罩。",
+    "en": "Silver-haired cat-ear Mio in Casual Home loungewear decomposed directly from her worn turnaround art."
+  }
+}
