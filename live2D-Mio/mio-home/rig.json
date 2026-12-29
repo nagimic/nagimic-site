@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "Mio - Casual Home Ver. (4K SR + 9-Axis Eyes & Nose + Dual-Bust Physics)",
-  "version": "4.4.0",
+  "version": "4.4.1",
   "faceTurn": {
     "chinHeight": 0.956,
     "hairModel": "analytic",
@@ -152,7 +152,7 @@
       ],
       "meshCols": 16,
       "meshRows": 16,
-      "src": "parts/back_hair.png",
+      "src": "parts/back_hair.webp",
       "bounds": {
         "x": 220.5,
         "y": 189,
@@ -175,7 +175,7 @@
       ],
       "meshCols": 12,
       "meshRows": 12,
-      "src": "parts/cardigan_back.png",
+      "src": "parts/cardigan_back.webp",
       "bounds": {
         "x": 320,
         "y": 465,
@@ -198,7 +198,7 @@
       ],
       "meshCols": 32,
       "meshRows": 88,
-      "src": "parts/body_inner.png",
+      "src": "parts/body_inner.webp",
       "bounds": {
         "x": 297,
         "y": 319,
@@ -220,7 +220,7 @@
       ],
       "meshCols": 6,
       "meshRows": 4,
-      "src": "parts/neck_shadow.png",
+      "src": "parts/neck_shadow.webp",
       "bounds": {
         "x": 394,
         "y": 332,
@@ -246,7 +246,7 @@
       ],
       "meshCols": 12,
       "meshRows": 18,
-      "src": "parts/arm_R.png",
+      "src": "parts/arm_R.webp",
       "bounds": {
         "x": 243,
         "y": 470,
@@ -271,7 +271,7 @@
       ],
       "meshCols": 12,
       "meshRows": 18,
-      "src": "parts/arm_L.png",
+      "src": "parts/arm_L.webp",
       "bounds": {
         "x": 489,
         "y": 485,
@@ -294,7 +294,7 @@
       ],
       "meshCols": 16,
       "meshRows": 18,
-      "src": "parts/cardigan_front.png",
+      "src": "parts/cardigan_front.webp",
       "bounds": {
         "x": 287,
         "y": 412,
@@ -316,7 +316,7 @@
       ],
       "meshCols": 6,
       "meshRows": 6,
-      "src": "parts/head_fin_R.png",
+      "src": "parts/head_fin_R.webp",
       "bounds": {
         "x": 347.65,
         "y": 185.54,
@@ -338,7 +338,7 @@
       ],
       "meshCols": 6,
       "meshRows": 6,
-      "src": "parts/head_fin_L.png",
+      "src": "parts/head_fin_L.webp",
       "bounds": {
         "x": 463.78,
         "y": 187.17,
@@ -360,7 +360,7 @@
       ],
       "meshCols": 14,
       "meshRows": 14,
-      "src": "parts/face_base.png",
+      "src": "parts/face_base.webp",
       "bounds": {
         "x": 372.3,
         "y": 196.34,
@@ -382,7 +382,7 @@
       ],
       "meshCols": 2,
       "meshRows": 2,
-      "src": "parts/nose.png",
+      "src": "parts/nose.webp",
       "bounds": {
         "x": 428.54,
         "y": 314.31,
@@ -405,7 +405,7 @@
       ],
       "meshCols": 8,
       "meshRows": 4,
-      "src": "parts/eye_R_sclera.png",
+      "src": "parts/eye_R_sclera.webp",
       "bounds": {
         "x": 389.01,
         "y": 289.04,
@@ -427,7 +427,7 @@
       ],
       "meshCols": 10,
       "meshRows": 10,
-      "src": "parts/eye_R_iris.png",
+      "src": "parts/eye_R_iris.webp",
       "bounds": {
         "x": 393.29,
         "y": 288.63,
@@ -450,7 +450,7 @@
       ],
       "meshCols": 4,
       "meshRows": 4,
-      "src": "parts/eye_R_highlight_sub.png",
+      "src": "parts/eye_R_highlight_sub.webp",
       "bounds": {
         "x": 405.11,
         "y": 300.86,
@@ -473,7 +473,7 @@
       ],
       "meshCols": 4,
       "meshRows": 4,
-      "src": "parts/eye_R_highlight_main.png",
+      "src": "parts/eye_R_highlight_main.webp",
       "bounds": {
         "x": 397.16,
         "y": 295.56,
@@ -496,7 +496,7 @@
       ],
       "meshCols": 4,
       "meshRows": 4,
-      "src": "parts/eye_R_starry.png",
+      "src": "parts/eye_R_starry.webp",
       "bounds": {
         "x": 396.31,
         "y": 291.71,
@@ -519,7 +519,7 @@
       ],
       "meshCols": 6,
       "meshRows": 2,
-      "src": "parts/eye_R_lashes_lower.png",
+      "src": "parts/eye_R_lashes_lower.webp",
       "bounds": {
         "x": 379.43,
         "y": 301.06,
@@ -541,7 +541,7 @@
       ],
       "meshCols": 12,
       "meshRows": 6,
-      "src": "parts/eye_R_lashes_upper.png",
+      "src": "parts/eye_R_lashes_upper.webp",
       "bounds": {
         "x": 380.86,
         "y": 285.99,
@@ -563,7 +563,7 @@
       ],
       "meshCols": 6,
       "meshRows": 2,
-      "src": "parts/eye_R_crease.png",
+      "src": "parts/eye_R_crease.webp",
       "bounds": {
         "x": 398.38,
         "y": 279.87,
@@ -585,7 +585,7 @@
       ],
       "meshCols": 8,
       "meshRows": 4,
-      "src": "parts/eye_R_closed.png",
+      "src": "parts/eye_R_closed.webp",
       "bounds": {
         "x": 387.46,
         "y": 295.71,
@@ -607,7 +607,7 @@
       ],
       "meshCols": 8,
       "meshRows": 4,
-      "src": "parts/eye_L_sclera.png",
+      "src": "parts/eye_L_sclera.webp",
       "bounds": {
         "x": 446.26,
         "y": 289.04,
@@ -629,7 +629,7 @@
       ],
       "meshCols": 10,
       "meshRows": 10,
-      "src": "parts/eye_L_iris.png",
+      "src": "parts/eye_L_iris.webp",
       "bounds": {
         "x": 449.32,
         "y": 288.63,
@@ -652,7 +652,7 @@
       ],
       "meshCols": 4,
       "meshRows": 4,
-      "src": "parts/eye_L_highlight_sub.png",
+      "src": "parts/eye_L_highlight_sub.webp",
       "bounds": {
         "x": 461.14,
         "y": 300.86,
@@ -675,7 +675,7 @@
       ],
       "meshCols": 4,
       "meshRows": 4,
-      "src": "parts/eye_L_highlight_main.png",
+      "src": "parts/eye_L_highlight_main.webp",
       "bounds": {
         "x": 453.19,
         "y": 295.56,
@@ -698,7 +698,7 @@
       ],
       "meshCols": 4,
       "meshRows": 4,
-      "src": "parts/eye_L_starry.png",
+      "src": "parts/eye_L_starry.webp",
       "bounds": {
         "x": 452.34,
         "y": 291.71,
@@ -721,7 +721,7 @@
       ],
       "meshCols": 6,
       "meshRows": 2,
-      "src": "parts/eye_L_lashes_lower.png",
+      "src": "parts/eye_L_lashes_lower.webp",
       "bounds": {
         "x": 449.73,
         "y": 301.06,
@@ -743,7 +743,7 @@
       ],
       "meshCols": 12,
       "meshRows": 6,
-      "src": "parts/eye_L_lashes_upper.png",
+      "src": "parts/eye_L_lashes_upper.webp",
       "bounds": {
         "x": 443.82,
         "y": 285.99,
@@ -765,7 +765,7 @@
       ],
       "meshCols": 6,
       "meshRows": 2,
-      "src": "parts/eye_L_crease.png",
+      "src": "parts/eye_L_crease.webp",
       "bounds": {
         "x": 443,
         "y": 279.87,
@@ -787,7 +787,7 @@
       ],
       "meshCols": 8,
       "meshRows": 4,
-      "src": "parts/eye_L_closed.png",
+      "src": "parts/eye_L_closed.webp",
       "bounds": {
         "x": 443.54,
         "y": 295.71,
@@ -809,7 +809,7 @@
       ],
       "meshCols": 8,
       "meshRows": 6,
-      "src": "parts/mouth_cavity.png",
+      "src": "parts/mouth_cavity.webp",
       "bounds": {
         "x": 421.4,
         "y": 325.61,
@@ -831,7 +831,7 @@
       ],
       "meshCols": 6,
       "meshRows": 4,
-      "src": "parts/mouth_tongue.png",
+      "src": "parts/mouth_tongue.webp",
       "bounds": {
         "x": 421.4,
         "y": 325.61,
@@ -854,7 +854,7 @@
       ],
       "meshCols": 6,
       "meshRows": 2,
-      "src": "parts/mouth_teeth.png",
+      "src": "parts/mouth_teeth.webp",
       "bounds": {
         "x": 421.4,
         "y": 325.61,
@@ -877,7 +877,7 @@
       ],
       "meshCols": 8,
       "meshRows": 4,
-      "src": "parts/mouth_closed.png",
+      "src": "parts/mouth_closed.webp",
       "bounds": {
         "x": 419.98,
         "y": 327.75,
@@ -899,7 +899,7 @@
       ],
       "meshCols": 8,
       "meshRows": 2,
-      "src": "parts/brow_R.png",
+      "src": "parts/brow_R.webp",
       "bounds": {
         "x": 387.79,
         "y": 269.28,
@@ -921,7 +921,7 @@
       ],
       "meshCols": 8,
       "meshRows": 2,
-      "src": "parts/brow_L.png",
+      "src": "parts/brow_L.webp",
       "bounds": {
         "x": 447.69,
         "y": 269.48,
@@ -943,7 +943,7 @@
       ],
       "meshCols": 10,
       "meshRows": 14,
-      "src": "parts/hair_side_R.png",
+      "src": "parts/hair_side_R.webp",
       "bounds": {
         "x": 329.92,
         "y": 245.44,
@@ -965,7 +965,7 @@
       ],
       "meshCols": 10,
       "meshRows": 14,
-      "src": "parts/hair_side_L.png",
+      "src": "parts/hair_side_L.webp",
       "bounds": {
         "x": 459.3,
         "y": 245.44,
@@ -987,7 +987,7 @@
       ],
       "meshCols": 14,
       "meshRows": 12,
-      "src": "parts/hair_bangs.png",
+      "src": "parts/hair_bangs.webp",
       "bounds": {
         "x": 358.45,
         "y": 187.37,
@@ -1017,7 +1017,7 @@
       ],
       "meshCols": 12,
       "meshRows": 8,
-      "src": "parts/sleep_mask.png",
+      "src": "parts/sleep_mask.webp",
       "bounds": {
         "x": 356,
         "y": 192,

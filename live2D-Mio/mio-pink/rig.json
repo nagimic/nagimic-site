@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "Mio - Pink Cable-Knit Pajama Ver. (8K Master-Locked Face & Hair + faceTurn)",
-  "version": "6.3.0",
+  "version": "6.3.1",
   "faceTurn": {
     "chinHeight": 1.007,
     "hairModel": "analytic",
@@ -158,7 +158,7 @@
         "w": 395.55,
         "h": 545.02
       },
-      "src": "parts/back_hair.png",
+      "src": "parts/back_hair.webp",
       "visible": true,
       "opacity": 1
     },
@@ -181,7 +181,7 @@
         "w": 208.21,
         "h": 277.95
       },
-      "src": "parts/cardigan_back.png",
+      "src": "parts/cardigan_back.webp",
       "visible": true,
       "opacity": 1
     },
@@ -204,7 +204,7 @@
         "w": 176.29,
         "h": 792.6
       },
-      "src": "parts/body_inner.png",
+      "src": "parts/body_inner.webp",
       "visible": true,
       "opacity": 1
     },
@@ -228,7 +228,7 @@
         "w": 48.52,
         "h": 27.29
       },
-      "src": "parts/neck_shadow.png",
+      "src": "parts/neck_shadow.webp",
       "visible": true
     },
     {
@@ -252,7 +252,7 @@
         "w": 126.15,
         "h": 311.19
       },
-      "src": "parts/arm_R.png",
+      "src": "parts/arm_R.webp",
       "visible": true,
       "opacity": 1
     },
@@ -277,7 +277,7 @@
         "w": 127.51,
         "h": 313.13
       },
-      "src": "parts/arm_L.png",
+      "src": "parts/arm_L.webp",
       "visible": true,
       "opacity": 1
     },
@@ -299,7 +299,7 @@
         "w": 60.21,
         "h": 71.68
       },
-      "src": "parts/head_fin_R.png",
+      "src": "parts/head_fin_R.webp",
       "visible": true,
       "opacity": 1
     },
@@ -321,7 +321,7 @@
         "w": 57.99,
         "h": 78.59
       },
-      "src": "parts/head_fin_L.png",
+      "src": "parts/head_fin_L.webp",
       "visible": true,
       "opacity": 1
     },
@@ -343,7 +343,7 @@
         "w": 113.76,
         "h": 149.78
       },
-      "src": "parts/face_base.png",
+      "src": "parts/face_base.webp",
       "visible": true,
       "opacity": 1
     },
@@ -366,7 +366,7 @@
         "w": 26.28,
         "h": 13.14
       },
-      "src": "parts/blush_L.png",
+      "src": "parts/blush_L.webp",
       "visible": true
     },
     {
@@ -388,7 +388,7 @@
         "w": 26.28,
         "h": 13.14
       },
-      "src": "parts/blush_R.png",
+      "src": "parts/blush_R.webp",
       "visible": true
     },
     {
@@ -410,7 +410,7 @@
         "w": 2.34,
         "h": 3.82
       },
-      "src": "parts/nose.png",
+      "src": "parts/nose.webp",
       "visible": true,
       "opacity": 1
     },
@@ -433,7 +433,7 @@
         "h": 16.78
       },
       "opacity": 1.0,
-      "src": "parts/eye_R_sclera.png",
+      "src": "parts/eye_R_sclera.webp",
       "visible": true
     },
     {
@@ -456,7 +456,7 @@
       },
       "opacity": 1.0,
       "clipBy": "eye_R_sclera",
-      "src": "parts/eye_R_iris.png",
+      "src": "parts/eye_R_iris.webp",
       "visible": true
     },
     {
@@ -479,7 +479,7 @@
       },
       "opacity": 1.0,
       "clipBy": "eye_R_sclera",
-      "src": "parts/eye_R_highlight_sub.png",
+      "src": "parts/eye_R_highlight_sub.webp",
       "visible": true
     },
     {
@@ -502,7 +502,7 @@
       },
       "opacity": 1.0,
       "clipBy": "eye_R_sclera",
-      "src": "parts/eye_R_highlight_main.png",
+      "src": "parts/eye_R_highlight_main.webp",
       "visible": true
     },
     {
@@ -524,7 +524,7 @@
         "h": 14.81
       },
       "clipBy": "eye_R_sclera",
-      "src": "parts/eye_R_starry.png",
+      "src": "parts/eye_R_starry.webp",
       "visible": true,
       "opacity": 1
     },
@@ -547,7 +547,7 @@
         "h": 9.01
       },
       "opacity": 1.0,
-      "src": "parts/eye_R_lashes_lower.png",
+      "src": "parts/eye_R_lashes_lower.webp",
       "visible": true
     },
     {
@@ -569,7 +569,7 @@
         "h": 13.08
       },
       "opacity": 1.0,
-      "src": "parts/eye_R_lashes_upper.png",
+      "src": "parts/eye_R_lashes_upper.webp",
       "visible": true
     },
     {
@@ -591,7 +591,7 @@
         "h": 8.51
       },
       "opacity": 1.0,
-      "src": "parts/eye_R_crease.png",
+      "src": "parts/eye_R_crease.webp",
       "visible": true
     },
     {
@@ -612,7 +612,7 @@
         "w": 31.33,
         "h": 9.85
       },
-      "src": "parts/eye_R_closed.png",
+      "src": "parts/eye_R_closed.webp",
       "visible": true,
       "opacity": 1
     },
@@ -635,7 +635,7 @@
         "h": 16.78
       },
       "opacity": 1.0,
-      "src": "parts/eye_L_sclera.png",
+      "src": "parts/eye_L_sclera.webp",
       "visible": true
     },
     {
@@ -658,7 +658,7 @@
       },
       "opacity": 1.0,
       "clipBy": "eye_L_sclera",
-      "src": "parts/eye_L_iris.png",
+      "src": "parts/eye_L_iris.webp",
       "visible": true
     },
     {
@@ -681,7 +681,7 @@
       },
       "opacity": 1.0,
       "clipBy": "eye_L_sclera",
-      "src": "parts/eye_L_highlight_sub.png",
+      "src": "parts/eye_L_highlight_sub.webp",
       "visible": true
     },
     {
@@ -704,7 +704,7 @@
       },
       "opacity": 1.0,
       "clipBy": "eye_L_sclera",
-      "src": "parts/eye_L_highlight_main.png",
+      "src": "parts/eye_L_highlight_main.webp",
       "visible": true
     },
     {
@@ -726,7 +726,7 @@
         "h": 14.7
       },
       "clipBy": "eye_L_sclera",
-      "src": "parts/eye_L_starry.png",
+      "src": "parts/eye_L_starry.webp",
       "visible": true,
       "opacity": 1
     },
@@ -749,7 +749,7 @@
         "h": 8.64
       },
       "opacity": 1.0,
-      "src": "parts/eye_L_lashes_lower.png",
+      "src": "parts/eye_L_lashes_lower.webp",
       "visible": true
     },
     {
@@ -771,7 +771,7 @@
         "h": 12.95
       },
       "opacity": 1.0,
-      "src": "parts/eye_L_lashes_upper.png",
+      "src": "parts/eye_L_lashes_upper.webp",
       "visible": true
     },
     {
@@ -793,7 +793,7 @@
         "h": 7.9
       },
       "opacity": 1.0,
-      "src": "parts/eye_L_crease.png",
+      "src": "parts/eye_L_crease.webp",
       "visible": true
     },
     {
@@ -814,7 +814,7 @@
         "w": 31.33,
         "h": 9.85
       },
-      "src": "parts/eye_L_closed.png",
+      "src": "parts/eye_L_closed.webp",
       "visible": true,
       "opacity": 1
     },
@@ -836,7 +836,7 @@
         "w": 20.21,
         "h": 13.9
       },
-      "src": "parts/mouth_cavity.png",
+      "src": "parts/mouth_cavity.webp",
       "visible": true,
       "opacity": 1
     },
@@ -859,7 +859,7 @@
         "h": 13.9
       },
       "clipBy": "mouth_cavity",
-      "src": "parts/mouth_tongue.png",
+      "src": "parts/mouth_tongue.webp",
       "visible": true,
       "opacity": 1
     },
@@ -881,7 +881,7 @@
         "w": 16.53,
         "h": 5.43
       },
-      "src": "parts/mouth_closed.png",
+      "src": "parts/mouth_closed.webp",
       "visible": true,
       "opacity": 1
     },
@@ -903,7 +903,7 @@
         "w": 30.32,
         "h": 6.06
       },
-      "src": "parts/brow_R.png",
+      "src": "parts/brow_R.webp",
       "visible": true,
       "opacity": 1
     },
@@ -925,7 +925,7 @@
         "w": 30.32,
         "h": 6.06
       },
-      "src": "parts/brow_L.png",
+      "src": "parts/brow_L.webp",
       "visible": true,
       "opacity": 1
     },
@@ -948,7 +948,7 @@
         "w": 77.07,
         "h": 287.58
       },
-      "src": "parts/hair_side_R.png",
+      "src": "parts/hair_side_R.webp",
       "visible": true,
       "opacity": 1
     },
@@ -971,7 +971,7 @@
         "w": 77.38,
         "h": 288.06
       },
-      "src": "parts/hair_side_L.png",
+      "src": "parts/hair_side_L.webp",
       "visible": true,
       "opacity": 1
     },
@@ -994,7 +994,7 @@
         "w": 132.76,
         "h": 111.78
       },
-      "src": "parts/hair_bangs.png",
+      "src": "parts/hair_bangs.webp",
       "visible": true,
       "opacity": 1
     }

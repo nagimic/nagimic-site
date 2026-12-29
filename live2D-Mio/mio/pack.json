@@ -24,12 +24,23 @@
     "frontHairUnified": true,
     "noseProfile": false,
     "headSolid": {
-      "at": [432, 260],
-      "radii": [80, 90, 50],
+      "at": [
+        432,
+        260
+      ],
+      "radii": [
+        80,
+        90,
+        50
+      ],
       "turn": 24,
       "up": 14,
       "down": 11,
-      "neck": [9, 6, 6],
+      "neck": [
+        9,
+        6,
+        6
+      ],
       "hairRoundness": 0.66,
       "back": 14
     },
@@ -99,5 +110,6 @@
       "featureHint": "38개 고해상도 파츠, 고양이귀 물리·은발 롱헤어·별눈 및 AIUEO 마스크 입",
       "keywords": "mio 미오 은발 고양이귀 핑크눈 레이스 세일러 캐릭터 전환"
     }
-  }
+  },
+  "version": "3.3.1"
 }
