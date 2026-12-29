@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "Mio - Casual Home Ver. (4K SR + 9-Axis Eyes & Nose + Dual-Bust Physics)",
-  "version": "4.3.0",
+  "version": "4.4.0",
   "faceTurn": {
     "chinHeight": 0.956,
     "hairModel": "analytic",
@@ -123,18 +123,18 @@
   ],
   "bust": {
     "left": [
-      452,
-      468
+      455.0,
+      467.0
     ],
     "right": [
-      389,
-      466
+      387.0,
+      465.0
     ],
     "radius": [
-      31,
-      29
+      34,
+      30
     ],
-    "amount": 0.92
+    "amount": 1.5
   },
   "hairHang": 0.88,
   "canvasWidth": 864,
@@ -196,8 +196,8 @@
         432,
         620
       ],
-      "meshCols": 24,
-      "meshRows": 56,
+      "meshCols": 32,
+      "meshRows": 88,
       "src": "parts/body_inner.png",
       "bounds": {
         "x": 297,
@@ -425,8 +425,8 @@
         403.96,
         299.51
       ],
-      "meshCols": 6,
-      "meshRows": 6,
+      "meshCols": 10,
+      "meshRows": 10,
       "src": "parts/eye_R_iris.png",
       "bounds": {
         "x": 393.29,
@@ -539,8 +539,8 @@
         403.96,
         299.51
       ],
-      "meshCols": 8,
-      "meshRows": 4,
+      "meshCols": 12,
+      "meshRows": 6,
       "src": "parts/eye_R_lashes_upper.png",
       "bounds": {
         "x": 380.86,
@@ -627,8 +627,8 @@
         460.04,
         299.51
       ],
-      "meshCols": 6,
-      "meshRows": 6,
+      "meshCols": 10,
+      "meshRows": 10,
       "src": "parts/eye_L_iris.png",
       "bounds": {
         "x": 449.32,
@@ -741,8 +741,8 @@
         460.04,
         299.51
       ],
-      "meshCols": 8,
-      "meshRows": 4,
+      "meshCols": 12,
+      "meshRows": 6,
       "src": "parts/eye_L_lashes_upper.png",
       "bounds": {
         "x": 443.82,

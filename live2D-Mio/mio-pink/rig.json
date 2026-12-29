@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "Mio - Pink Cable-Knit Pajama Ver. (8K Master-Locked Face & Hair + faceTurn)",
-  "version": "6.2.0",
+  "version": "6.3.0",
   "faceTurn": {
     "chinHeight": 1.007,
     "hairModel": "analytic",
@@ -123,18 +123,18 @@
   ],
   "bust": {
     "left": [
-      459.29,
-      462.5
+      466.0,
+      464.0
     ],
     "right": [
-      402.69,
-      462.5
+      396.0,
+      464.0
     ],
     "radius": [
-      24,
-      22
+      34,
+      30
     ],
-    "amount": 0.9
+    "amount": 1.5
   },
   "hairHang": 0.9,
   "canvasWidth": 864,
@@ -196,8 +196,8 @@
         432.0,
         618.66
       ],
-      "meshCols": 24,
-      "meshRows": 56,
+      "meshCols": 32,
+      "meshRows": 88,
       "bounds": {
         "x": 344.89,
         "y": 331.1,
@@ -446,8 +446,8 @@
         405.32,
         295.12
       ],
-      "meshCols": 6,
-      "meshRows": 6,
+      "meshCols": 10,
+      "meshRows": 10,
       "bounds": {
         "x": 395.71,
         "y": 285.94,
@@ -472,12 +472,12 @@
       "meshCols": 4,
       "meshRows": 4,
       "bounds": {
-        "x": 408.17,
-        "y": 294.58,
-        "w": 3.7,
-        "h": 2.96
+        "x": 410.76,
+        "y": 295.94,
+        "w": 3.33,
+        "h": 2.71
       },
-      "opacity": 0.72,
+      "opacity": 1.0,
       "clipBy": "eye_R_sclera",
       "src": "parts/eye_R_highlight_sub.png",
       "visible": true
@@ -495,12 +495,12 @@
       "meshCols": 4,
       "meshRows": 4,
       "bounds": {
-        "x": 398.79,
-        "y": 290.51,
-        "w": 4.94,
+        "x": 399.04,
+        "y": 291.62,
+        "w": 4.81,
         "h": 4.07
       },
-      "opacity": 0.76,
+      "opacity": 1.0,
       "clipBy": "eye_R_sclera",
       "src": "parts/eye_R_highlight_main.png",
       "visible": true
@@ -560,8 +560,8 @@
         405.32,
         295.12
       ],
-      "meshCols": 8,
-      "meshRows": 4,
+      "meshCols": 12,
+      "meshRows": 6,
       "bounds": {
         "x": 385.34,
         "y": 284.34,
@@ -648,8 +648,8 @@
         458.53,
         294.31
       ],
-      "meshCols": 6,
-      "meshRows": 6,
+      "meshCols": 10,
+      "meshRows": 10,
       "bounds": {
         "x": 448.89,
         "y": 285.2,
@@ -674,12 +674,12 @@
       "meshCols": 4,
       "meshRows": 4,
       "bounds": {
-        "x": 461.35,
-        "y": 293.84,
-        "w": 3.82,
-        "h": 2.96
+        "x": 463.57,
+        "y": 293.96,
+        "w": 3.21,
+        "h": 2.71
       },
-      "opacity": 0.72,
+      "opacity": 1.0,
       "clipBy": "eye_L_sclera",
       "src": "parts/eye_L_highlight_sub.png",
       "visible": true
@@ -697,12 +697,12 @@
       "meshCols": 4,
       "meshRows": 4,
       "bounds": {
-        "x": 451.97,
+        "x": 452.1,
         "y": 289.64,
-        "w": 4.94,
-        "h": 4.19
+        "w": 4.81,
+        "h": 3.95
       },
-      "opacity": 0.76,
+      "opacity": 1.0,
       "clipBy": "eye_L_sclera",
       "src": "parts/eye_L_highlight_main.png",
       "visible": true
@@ -762,8 +762,8 @@
         458.53,
         294.31
       ],
-      "meshCols": 8,
-      "meshRows": 4,
+      "meshCols": 12,
+      "meshRows": 6,
       "bounds": {
         "x": 445.43,
         "y": 283.72,
