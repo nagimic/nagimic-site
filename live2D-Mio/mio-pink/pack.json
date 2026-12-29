@@ -1,0 +1,10 @@
+{
+  "id": "mio-pink",
+  "name": "Mio (Pink Pajama)",
+  "nameZh": "Mio（粉紅針織睡衣）",
+  "version": "5.0.0",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": "avatar.png",
+  "order": 10
+}
