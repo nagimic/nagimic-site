@@ -1,95 +1,95 @@
 {
   "schema": 2,
-  "modelName": "Mio - Pink Cable-Knit Pajama Ver. (8K Master-Locked Face & Hair + faceTurn)",
-  "version": "6.3.1",
+  "modelName": "Mio - Pink Cable-Knit Pajama Ver. (8K Master-Locked Full-Body + Seamless Hair/Arms/Hands)",
+  "version": "6.4.0",
   "faceTurn": {
     "chinHeight": 1.007,
     "hairModel": "analytic",
-    "fairOutline": 0.5,
+    "fairOutline": 0.35,
     "shape": {
-      "farEye": 0.34,
-      "foreheadUp": 0.22,
-      "lowerDown": 0.22,
-      "bow": 1.16,
-      "mouthBow": 0.035,
-      "neckUp": 0.24,
-      "sideHairNear": 0.05,
-      "pitchExtra": 0.15,
-      "pitchExtraDown": 0.18,
-      "mouthDown": 0.06,
-      "eyeInside": 0.62,
-      "eyeArch": 0.07,
-      "eyeLidDown": 0.11
+      "farEye": 0.14,
+      "foreheadUp": 0.12,
+      "lowerDown": 0.12,
+      "bow": 0.42,
+      "mouthBow": 0.02,
+      "neckUp": 0.14,
+      "sideHairNear": 0.03,
+      "pitchExtra": 0.08,
+      "pitchExtraDown": 0.1,
+      "mouthDown": 0.04,
+      "eyeInside": 0.24,
+      "eyeArch": 0.04,
+      "eyeLidDown": 0.07
     },
     "place": {
       "eyes": {
         "turn": [
-          -1.2,
-          -1.2,
-          -1.0
+          -0.8,
+          -0.8,
+          -0.6
         ],
         "drop": [
-          1.5,
-          -1.8
+          1.0,
+          -1.2
         ],
         "far": [
-          0.8,
-          0.4,
-          -0.4
+          0.3,
+          0.2,
+          -0.2
         ]
       },
       "nose": {
         "turn": [
-          -1.2,
-          -1.5,
-          -1.2
+          -0.9,
+          -1.0,
+          -0.8
         ],
         "drop": [
-          1.0,
-          -1.8
+          0.7,
+          -1.1
         ]
       },
       "mouth": {
         "turn": [
-          -1.6,
-          -2.0,
-          -1.6
+          -1.1,
+          -1.3,
+          -1.0
         ],
         "drop": [
-          1.2,
-          -2.2
+          0.8,
+          -1.4
         ]
       },
       "jaw": {
         "turn": [
-          4.5,
-          6.0,
-          4.0
+          2.0,
+          2.8,
+          1.8
         ],
-        "corner": 0.58,
+        "corner": 0.48,
         "above": [
-          0.55,
-          0.68,
-          0.6
+          0.36,
+          0.44,
+          0.4
         ],
-        "below": 0.52,
-        "across": 0.58,
-        "lift": 0.24,
+        "below": 0.38,
+        "across": 0.44,
+        "lift": 0.14,
         "hair": {
           "out": [
-            0.48,
-            0.54,
-            0.48
+            0.3,
+            0.36,
+            0.3
           ],
-          "below": 0.58
+          "below": 0.42
         }
       }
     }
   },
   "headRange": {
-    "x": 0.95,
-    "y": 0.95,
-    "z": 1.05
+    "x": 0.8,
+    "y": 0.8,
+    "z": 0.88
   },
   "armSwing": {
     "in": 0.04,
@@ -136,7 +136,7 @@
     ],
     "amount": 1.5
   },
-  "hairHang": 0.9,
+  "hairHang": 0.85,
   "canvasWidth": 864,
   "canvasHeight": 1152,
   "parts": [
@@ -153,10 +153,10 @@
       "meshCols": 16,
       "meshRows": 20,
       "bounds": {
-        "x": 234.44,
-        "y": 189.87,
-        "w": 395.55,
-        "h": 545.02
+        "x": 218.31,
+        "y": 188.75,
+        "w": 427.81,
+        "h": 548.71
       },
       "src": "parts/back_hair.webp",
       "visible": true,
@@ -176,9 +176,9 @@
       "meshCols": 12,
       "meshRows": 12,
       "bounds": {
-        "x": 327.89,
+        "x": 319.81,
         "y": 419.04,
-        "w": 208.21,
+        "w": 224.38,
         "h": 277.95
       },
       "src": "parts/cardigan_back.webp",
@@ -187,8 +187,8 @@
     },
     {
       "id": "body_inner",
-      "name": "Worn Pink Pajama Torso, Shorts & Legs",
-      "nameZh": "粉紅荷葉睡衣身體與雙腿",
+      "name": "Worn Pink Pajama Torso, Bare Shoulders, Shorts & Legs",
+      "nameZh": "粉紅荷葉睡衣身體、裸肩手臂與雙腿",
       "group": "body",
       "role": "body_inner",
       "zIndex": 2,
@@ -199,9 +199,9 @@
       "meshCols": 32,
       "meshRows": 88,
       "bounds": {
-        "x": 344.89,
+        "x": 326.32,
         "y": 331.1,
-        "w": 176.29,
+        "w": 209.67,
         "h": 792.6
       },
       "src": "parts/body_inner.webp",
@@ -247,10 +247,10 @@
       "meshCols": 14,
       "meshRows": 20,
       "bounds": {
-        "x": 245.05,
+        "x": 243.03,
         "y": 409.98,
-        "w": 126.15,
-        "h": 311.19
+        "w": 128.09,
+        "h": 310.99
       },
       "src": "parts/arm_R.webp",
       "visible": true,
@@ -274,8 +274,8 @@
       "bounds": {
         "x": 491.87,
         "y": 409.98,
-        "w": 127.51,
-        "h": 313.13
+        "w": 129.65,
+        "h": 311.38
       },
       "src": "parts/arm_L.webp",
       "visible": true,
@@ -341,7 +341,7 @@
         "x": 375.1,
         "y": 199.33,
         "w": 113.76,
-        "h": 149.78
+        "h": 149.29
       },
       "src": "parts/face_base.webp",
       "visible": true,
@@ -563,9 +563,9 @@
       "meshCols": 12,
       "meshRows": 6,
       "bounds": {
-        "x": 385.34,
+        "x": 384.73,
         "y": 284.34,
-        "w": 33.56,
+        "w": 34.3,
         "h": 13.08
       },
       "opacity": 1.0,
@@ -788,9 +788,9 @@
       "meshRows": 2,
       "bounds": {
         "x": 449.38,
-        "y": 281.5,
+        "y": 281.37,
         "w": 23.81,
-        "h": 7.9
+        "h": 8.02
       },
       "opacity": 1.0,
       "src": "parts/eye_L_crease.webp",
@@ -937,16 +937,16 @@
       "hairMode": "hang",
       "zIndex": 35,
       "pivot": [
-        373.38,
-        256.31
+        381.97,
+        219.42
       ],
       "meshCols": 10,
-      "meshRows": 16,
+      "meshRows": 18,
       "bounds": {
-        "x": 332.51,
-        "y": 234.58,
-        "w": 77.07,
-        "h": 287.58
+        "x": 332.54,
+        "y": 190.58,
+        "w": 82.75,
+        "h": 333.86
       },
       "src": "parts/hair_side_R.webp",
       "visible": true,
@@ -960,16 +960,16 @@
       "hairMode": "hang",
       "zIndex": 36,
       "pivot": [
-        490.62,
-        256.31
+        482.03,
+        219.42
       ],
       "meshCols": 10,
-      "meshRows": 16,
+      "meshRows": 18,
       "bounds": {
-        "x": 454.74,
-        "y": 234.11,
-        "w": 77.38,
-        "h": 288.06
+        "x": 448.36,
+        "y": 189.95,
+        "w": 84.65,
+        "h": 334.49
       },
       "src": "parts/hair_side_L.webp",
       "visible": true,
@@ -989,10 +989,10 @@
       "meshCols": 14,
       "meshRows": 12,
       "bounds": {
-        "x": 365.6,
+        "x": 361.66,
         "y": 185.76,
-        "w": 132.76,
-        "h": 111.78
+        "w": 140.53,
+        "h": 125.48
       },
       "src": "parts/hair_bangs.webp",
       "visible": true,
