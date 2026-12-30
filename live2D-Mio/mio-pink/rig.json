@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "Mio - Pink Cable-Knit Pajama Ver. (8K Master-Locked Full-Body + Seamless Hair/Arms/Hands)",
-  "version": "6.8.5",
+  "version": "6.9.0",
   "faceTurn": {
     "chinHeight": 0.981,
     "hairModel": "analytic",
@@ -136,7 +136,7 @@
     ],
     "amount": 1.5
   },
-  "hairHang": 0.85,
+  "hairHang": 0.92,
   "canvasWidth": 864,
   "canvasHeight": 1152,
   "parts": [
@@ -153,12 +153,12 @@
       "meshCols": 18,
       "meshRows": 22,
       "bounds": {
-        "x": 212.9,
-        "y": 202.86,
-        "w": 438.7,
-        "h": 531.99
+        "x": 231.37,
+        "y": 198.97,
+        "w": 401.57,
+        "h": 513.92
       },
-      "src": "parts_v685/back_hair.webp?v=6.8.5",
+      "src": "parts_v690/back_hair.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -177,11 +177,11 @@
       "meshRows": 12,
       "bounds": {
         "x": 323.6,
-        "y": 408.93,
-        "w": 226.4,
-        "h": 290.33
+        "y": 407.92,
+        "w": 224.89,
+        "h": 291.34
       },
-      "src": "parts_v685/cardigan_back.webp?v=6.8.5",
+      "src": "parts_v690/cardigan_back.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -199,12 +199,12 @@
       "meshCols": 32,
       "meshRows": 88,
       "bounds": {
-        "x": 342.54,
+        "x": 342.3,
         "y": 331.1,
-        "w": 190.63,
+        "w": 190.86,
         "h": 792.6
       },
-      "src": "parts_v685/body_inner.webp?v=6.8.5",
+      "src": "parts_v690/body_inner.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -228,7 +228,7 @@
         "w": 48.52,
         "h": 27.29
       },
-      "src": "parts_v685/neck_shadow.webp?v=6.8.5",
+      "src": "parts_v690/neck_shadow.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -247,12 +247,12 @@
       "meshCols": 14,
       "meshRows": 20,
       "bounds": {
-        "x": 252.09,
+        "x": 252.22,
         "y": 417.22,
-        "w": 119.93,
+        "w": 119.8,
         "h": 303.51
       },
-      "src": "parts_v685/arm_R.webp?v=6.8.5",
+      "src": "parts_v690/arm_R.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -274,10 +274,10 @@
       "bounds": {
         "x": 491.08,
         "y": 443.74,
-        "w": 120.3,
+        "w": 119.06,
         "h": 277.24
       },
-      "src": "parts_v685/arm_L.webp?v=6.8.5",
+      "src": "parts_v690/arm_L.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -296,10 +296,10 @@
       "bounds": {
         "x": 342.04,
         "y": 182.18,
-        "w": 71.31,
-        "h": 86.86
+        "w": 74.4,
+        "h": 89.82
       },
-      "src": "parts_v685/head_fin_R.webp?v=6.8.5",
+      "src": "parts_v690/head_fin_R.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -316,12 +316,12 @@
       "meshCols": 6,
       "meshRows": 6,
       "bounds": {
-        "x": 450.74,
+        "x": 447.77,
         "y": 179.34,
-        "w": 69.09,
-        "h": 89.7
+        "w": 72.05,
+        "h": 92.66
       },
-      "src": "parts_v685/head_fin_L.webp?v=6.8.5",
+      "src": "parts_v690/head_fin_L.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -343,7 +343,7 @@
         "w": 100.43,
         "h": 148.06
       },
-      "src": "parts_v685/face_base.webp?v=6.8.5",
+      "src": "parts_v690/face_base.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -366,7 +366,7 @@
         "w": 26.28,
         "h": 13.14
       },
-      "src": "parts_v685/blush_L.webp?v=6.8.5",
+      "src": "parts_v690/blush_L.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -388,7 +388,7 @@
         "w": 26.28,
         "h": 13.14
       },
-      "src": "parts_v685/blush_R.webp?v=6.8.5",
+      "src": "parts_v690/blush_R.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -410,7 +410,7 @@
         "w": 2.34,
         "h": 3.82
       },
-      "src": "parts_v685/nose.webp?v=6.8.5",
+      "src": "parts_v690/nose.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -433,7 +433,7 @@
         "h": 16.78
       },
       "opacity": 1.0,
-      "src": "parts_v685/eye_R_sclera.webp?v=6.8.5",
+      "src": "parts_v690/eye_R_sclera.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -456,7 +456,7 @@
       },
       "opacity": 1.0,
       "clipBy": "eye_R_sclera",
-      "src": "parts_v685/eye_R_iris.webp?v=6.8.5",
+      "src": "parts_v690/eye_R_iris.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -479,7 +479,7 @@
       },
       "opacity": 1.0,
       "clipBy": "eye_R_sclera",
-      "src": "parts_v685/eye_R_highlight_sub.webp?v=6.8.5",
+      "src": "parts_v690/eye_R_highlight_sub.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -502,7 +502,7 @@
       },
       "opacity": 1.0,
       "clipBy": "eye_R_sclera",
-      "src": "parts_v685/eye_R_highlight_main.webp?v=6.8.5",
+      "src": "parts_v690/eye_R_highlight_main.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -524,7 +524,7 @@
         "h": 15.3
       },
       "clipBy": "eye_R_sclera",
-      "src": "parts_v685/eye_R_starry.webp?v=6.8.5",
+      "src": "parts_v690/eye_R_starry.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -547,7 +547,7 @@
         "h": 8.14
       },
       "opacity": 1.0,
-      "src": "parts_v685/eye_R_lashes_lower.webp?v=6.8.5",
+      "src": "parts_v690/eye_R_lashes_lower.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -569,7 +569,7 @@
         "h": 18.51
       },
       "opacity": 1.0,
-      "src": "parts_v685/eye_R_lashes_upper.webp?v=6.8.5",
+      "src": "parts_v690/eye_R_lashes_upper.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -591,7 +591,7 @@
         "h": 5.06
       },
       "opacity": 1.0,
-      "src": "parts_v685/eye_R_crease.webp?v=6.8.5",
+      "src": "parts_v690/eye_R_crease.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -612,7 +612,7 @@
         "w": 31.33,
         "h": 9.85
       },
-      "src": "parts_v685/eye_R_closed.webp?v=6.8.5",
+      "src": "parts_v690/eye_R_closed.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -635,7 +635,7 @@
         "h": 15.79
       },
       "opacity": 1.0,
-      "src": "parts_v685/eye_L_sclera.webp?v=6.8.5",
+      "src": "parts_v690/eye_L_sclera.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -658,7 +658,7 @@
       },
       "opacity": 1.0,
       "clipBy": "eye_L_sclera",
-      "src": "parts_v685/eye_L_iris.webp?v=6.8.5",
+      "src": "parts_v690/eye_L_iris.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -681,7 +681,7 @@
       },
       "opacity": 1.0,
       "clipBy": "eye_L_sclera",
-      "src": "parts_v685/eye_L_highlight_sub.webp?v=6.8.5",
+      "src": "parts_v690/eye_L_highlight_sub.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -704,7 +704,7 @@
       },
       "opacity": 1.0,
       "clipBy": "eye_L_sclera",
-      "src": "parts_v685/eye_L_highlight_main.webp?v=6.8.5",
+      "src": "parts_v690/eye_L_highlight_main.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -726,7 +726,7 @@
         "h": 15.3
       },
       "clipBy": "eye_L_sclera",
-      "src": "parts_v685/eye_L_starry.webp?v=6.8.5",
+      "src": "parts_v690/eye_L_starry.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -749,7 +749,7 @@
         "h": 8.27
       },
       "opacity": 1.0,
-      "src": "parts_v685/eye_L_lashes_lower.webp?v=6.8.5",
+      "src": "parts_v690/eye_L_lashes_lower.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -767,11 +767,11 @@
       "bounds": {
         "x": 445.43,
         "y": 282.98,
-        "w": 35.29,
+        "w": 34.55,
         "h": 18.01
       },
       "opacity": 1.0,
-      "src": "parts_v685/eye_L_lashes_upper.webp?v=6.8.5",
+      "src": "parts_v690/eye_L_lashes_upper.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -793,7 +793,7 @@
         "h": 5.55
       },
       "opacity": 1.0,
-      "src": "parts_v685/eye_L_crease.webp?v=6.8.5",
+      "src": "parts_v690/eye_L_crease.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -814,7 +814,7 @@
         "w": 31.33,
         "h": 9.85
       },
-      "src": "parts_v685/eye_L_closed.webp?v=6.8.5",
+      "src": "parts_v690/eye_L_closed.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -836,7 +836,7 @@
         "w": 20.21,
         "h": 13.9
       },
-      "src": "parts_v685/mouth_cavity.webp?v=6.8.5",
+      "src": "parts_v690/mouth_cavity.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -859,7 +859,7 @@
         "h": 13.9
       },
       "clipBy": "mouth_cavity",
-      "src": "parts_v685/mouth_tongue.webp?v=6.8.5",
+      "src": "parts_v690/mouth_tongue.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -881,7 +881,7 @@
         "w": 16.53,
         "h": 5.43
       },
-      "src": "parts_v685/mouth_closed.webp?v=6.8.5",
+      "src": "parts_v690/mouth_closed.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -902,9 +902,9 @@
         "x": 333.4,
         "y": 212.65,
         "w": 75.63,
-        "h": 330.41
+        "h": 300.55
       },
-      "src": "parts_v685/hair_side_R.webp?v=6.8.5",
+      "src": "parts_v690/hair_side_R.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -925,9 +925,9 @@
         "x": 444.57,
         "y": 212.65,
         "w": 86.12,
-        "h": 344.11
+        "h": 343.86
       },
-      "src": "parts_v685/hair_side_L.webp?v=6.8.5",
+      "src": "parts_v690/hair_side_L.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -945,12 +945,12 @@
       "meshCols": 14,
       "meshRows": 12,
       "bounds": {
-        "x": 360.92,
+        "x": 361.78,
         "y": 185.76,
-        "w": 142.5,
-        "h": 116.47
+        "w": 140.78,
+        "h": 111.66
       },
-      "src": "parts_v685/hair_bangs.webp?v=6.8.5",
+      "src": "parts_v690/hair_bangs.webp?v=6.9.0",
       "visible": true,
       "opacity": 1
     },
@@ -960,7 +960,7 @@
       "nameZh": "右眉",
       "group": "face",
       "zIndex": 38,
-      "opacity": 0.86,
+      "opacity": 0.7,
       "pivot": [
         407.14,
         296.33
@@ -973,7 +973,7 @@
         "w": 33.86,
         "h": 13.14
       },
-      "src": "parts_v685/brow_R.webp?v=6.8.5",
+      "src": "parts_v690/brow_R.webp?v=6.9.0",
       "visible": true
     },
     {
@@ -982,7 +982,7 @@
       "nameZh": "左眉",
       "group": "face",
       "zIndex": 39,
-      "opacity": 0.86,
+      "opacity": 0.7,
       "pivot": [
         460.4,
         295.22
@@ -995,7 +995,7 @@
         "w": 35.88,
         "h": 12.63
       },
-      "src": "parts_v685/brow_L.webp?v=6.8.5",
+      "src": "parts_v690/brow_L.webp?v=6.9.0",
       "visible": true
     }
   ]
